@@ -23,12 +23,12 @@ Make sure your experimental data file is located at `data/F2_ALL_avg_totalerr_iv
 
 **3. Run the Code**
 ```bash
-python main.py
+BK-F2-PINN-test3-b.py
 ```
 *Note: The script will automatically use a GPU if available, otherwise it will run on the CPU.*
 
 ## 📂 Repository Structure
-* `main.py`: The core script containing the PINN model, physics calculator, and training loop.
+* `BK-F2-PINN-test3-b.py`: The core script containing the PINN model, physics calculator, and training loop.
 * `data/`: Directory for input datasets (e.g., HERA cross-section data).
 * `output_new1/`: Automatically generated folder containing output plots (`.pdf`), loss history, and saved model weights (`.pth`).
 
